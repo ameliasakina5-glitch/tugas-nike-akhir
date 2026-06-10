@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Clone - 'MOTOR KING' Slider</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton+SC&display=swap" rel="tailwindcss">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-white text-black antialiased">
+
+  <div class="bg-[#f5f5f5] text-[12px] px-12 py-1 flex justify-between items-center border-b border-gray-200">
+    <div class="flex items-center">
+      <img src="img/men/logonike.png" alt="nike jordan" class="w-auto h-5">
+    </div>
+    <div class="flex items-center space-x-3.5 font-medium text-[#111111]">
+      <a href="#" class="hover:opacity-60">Find a store</a>
+      <span class="text-gray-300">|</span>
+      <a href="#" class="hover:opacity-60">Help</a>
+      <span class="text-gray-300">|</span>
+      <a href="#" class="hover:opacity-60">Join Us</a>
+      <span class="text-gray-300">|</span>
+      <a href="#" class="hover:opacity-60">Sign In</a>
+    </div>
+  </div>
+
+  <header class="px-12 py-3 flex justify-between items-center bg-white sticky top-0 z-50 h-16">
+    <div class="flex-shrink-0 flex items-center">
+      <img src="img/men/Nikelogo.png" alt="Nikelogo" class="w-auto h-14">
+    </div>
+
+    <nav class="hidden md:flex items-center space-x-6 font-semibold text-[15px] text-[#111111] absolute left-1/2 transform -translate-x-1/2 whitespace-nowrap cursor-pointer no-underline hover:underline transition duration-300">
+      <a href="index.html" class="hover:opacity-60 py-2">New & Featured</a>
+      <a href="#" class="hover:opacity-60 py-2">Men</a>
+      <a href="woman.html" class="hover:opacity-60 py-2">Women</a>
+      <a href="kids.html" class="hover:opacity-60 py-2">Kids</a>
+      <a href="sale.html" class="hover:opacity-60 py-2">Sale</a>
+      <a href="snkrs.html" class="hover:opacity-60 py-2">SNKRS</a>
+    </nav>
+
+    <div class="flex items-center space-x-3 z-10">
+      <div class="relative hidden sm:block">
+        <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+          <svg class="h-5 w-5 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </span>
+        <input type="text" placeholder="Search" class="bg-[#f5f5f5] hover:bg-[#e5e5e5] rounded-full pl-10 pr-4 py-2 w-[180px] focus:outline-none font-medium text-sm transition-colors">
+      </div>
+      
+      <button class="p-2 hover:bg-gray-100 rounded-full transition">
+        <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+        </svg>
+      </button>
+
+      <button class="p-2 hover:bg-gray-100 rounded-full transition">
+        <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="bg-[#f5f5f5] text-center py-2.5 border-t border-gray-100">
+    <p class="text-[13px] font-normal text-black tracking-wide">Free Standard Delivery & 30-Day Free Returns</p>
+    <a href="#" class="text-[11px] font-bold underline block mt-0.5 hover:opacity-70 text-black tracking-wider">Join Now View Details</a>
+  </div>
+
+  <div class="w-full px-12 py-6 grid grid-cols-3 items-center bg-white">
+  <div class="text-3xl font-bold tracking-tight text-left text-black">Men</div>
+  
+  <div class="flex justify-center space-x-6 font-medium text-black text-sm md:text-base">
+    <a href="#" class="hover:text-neutral-500 transition-colors">Shoes</a>
+    <a href="#" class="hover:text-neutral-500 transition-colors">Clothing</a>
+    <a href="#" class="hover:text-neutral-500 transition-colors">Gear</a>
+  </div>
+  
+  <div></div>
+</div>
+
+<div class="w-full bg-gradient-to-r from-[#d84a16] via-[#e65c23] to-[#ef4444] text-white px-12 py-3.5 flex justify-between items-center uppercase tracking-wider text-[11px] font-bold">
+  <div>End of Season Sale</div>
+  <div>Extra 30% Off*</div>
+  
+  <div class="hidden sm:block">
+    <img src="img/men/nike-logo-putih-removebg-preview.png" alt="nike logo" class="w-auto h-11">
+  </div>
+  
+  <div class="flex items-center space-x-1 cursor-pointer hover:underline">
+    <span>Code: ICONIC</span>
+    <span>&rarr;</span>
+  </div>
+</div>
+
+<div class="w-full relative bg-black h-[580px] overflow-hidden flex flex-col justify-end items-center pb-14 text-white">
+  <img 
+    src="img/men/Pegasus 42.jpg" 
+    alt="Pegasus 42 Campaign" 
+    class="absolute inset-0 w-full h-full object-cover opacity-70 object-top"
+  >
+
+  <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-95"></div>
+
+  <div class="relative z-10 text-center px-6 max-w-3xl flex flex-col items-center">
+    <span class="text-sm font-medium tracking-wide mb-2 text-gray-200">Pegasus 42</span>
+    <h2 class="text-4xl md:text-6xl font-black tracking-tighter uppercase mb-3 leading-none">
+      Full Horsepower
+    </h2>
+    <p class="text-xs md:text-sm font-normal text-gray-300 max-w-lg leading-relaxed mb-6">
+      Same workhorse. New wings. Pegasus 42. Feel the power of full-length, curved Air Zoom.
+    </p>
+    <a href="#" class="bg-white text-black font-bold px-7 py-2.5 rounded-full hover:bg-neutral-200 transition-colors text-sm shadow-sm">
+      Shop
+    </a>
+  </div>
+
+  <div class="absolute bottom-6 right-12 z-10 flex space-x-3">
+    <button class="w-10 h-10 bg-white/80 hover:bg-white text-black rounded-full flex items-center justify-center transition-colors shadow-md">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path>
+      </svg>
+    </button>
+    <button class="w-10 h-10 bg-white/80 hover:bg-white text-black rounded-full flex items-center justify-center transition-colors shadow-md">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<section class="w-full px-12 py-10 bg-white">
+  <h2 class="text-3xl font-bold tracking-tight text-black mb-6">Featured</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+    <div class="flex flex-col">
+      <div class="aspect-[4/5] w-full overflow-hidden bg-gray-100 mb-4">
+        <img 
+          src="img/men/acg.jpeg" 
+          alt="ACG Pegasus Trail" 
+          class="w-full h-full object-cover"
+        >
+      </div>
+      <div class="flex-grow flex flex-col justify-between">
+        <div>
+          <h3 class="text-base font-bold text-black tracking-tight">ACG Pegasus Trail</h3>
+          <p class="text-base font-bold text-black tracking-tight">All-Terrain Horsepower</p>
+          <p class="text-sm text-neutral-600 mt-2 mb-4 leading-relaxed">Wreak havon every surface.</p>
+        </div>
+        <div>
+          <a href="#" class="inline-block bg-black text-white font-bold px-5 py-2 rounded-full hover:bg-neutral-800 transition-colors text-sm">
+            Shop
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col">
+      <div class="aspect-[4/5] w-full overflow-hidden bg-gray-100 mb-4">
+        <img 
+          src="img/men/IeBron XXIII Elite.jpg" 
+          alt="leBron XXIII Elite" 
+          class="w-full h-full object-cover"
+        >
+      </div>
+      <div class="flex-grow flex flex-col justify-between">
+        <div>
+          <h3 class="text-base font-bold text-black tracking-tight">leBron XXIII Elite</h3>
+          <p class="text-base font-bold text-black tracking-tight">‘HURT FEELINGS’</p>
+        </div>
+        <div class="mt-4">
+          <a href="#" class="inline-block bg-black text-white font-bold px-5 py-2 rounded-full hover:bg-neutral-800 transition-colors text-sm">
+            Shop
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col">
+      <div class="aspect-[4/5] w-full overflow-hidden bg-gray-100 mb-4">
+        <img 
+          src="img/men/Phantom 6.jpg " 
+          alt="Phantom 6" 
+          class="w-full h-full object-cover"
+        >
+      </div>
+      <div class="flex-grow flex flex-col justify-between">
+        <div>
+          <h3 class="text-base font-bold text-black tracking-tight">Phantom 6</h3>
+          <p class="text-base font-bold text-black tracking-tight">Haarneess Your Haaland</p>
+        </div>
+        <div class="mt-4">
+          <a href="#" class="inline-block bg-black text-white font-bold px-5 py-2 rounded-full hover:bg-neutral-800 transition-colors text-sm">
+            Shop
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="w-full px-12 py-10 bg-white">
+  <div class="flex justify-between items-center mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-black">New Arrivals</h2>
+    <div class="flex items-center space-x-4">
+      <a href="#" class="text-base font-semibold text-black hover:text-neutral-600 transition-colors">Shop</a>
+      <div class="flex space-x-2">
+        <button class="w-8 h-8 bg-[#f5f5f5] hover:bg-[#e5e5e5] text-black rounded-full flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path>
+          </svg>
+        </button>
+        <button class="w-8 h-8 bg-[#e5e5e5] hover:bg-neutral-300 text-black rounded-full flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="flex flex-col cursor-pointer group">
+      <div class="aspect-square w-full overflow-hidden bg-[#e5e5e5] mb-3">
+        <img 
+          src="img/men/Air Jordan 1 Low.jpg" 
+          alt="Air Jordan 1 low" 
+          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+        >
+      </div>
+      <div class="flex flex-col space-y-0.5">
+        <h3 class="text-base font-bold text-black tracking-tight">Air Jordan 1 low</h3>
+        <p class="text-sm text-neutral-400 font-medium">Men's Shoes</p>
+        <p class="text-base font-bold text-black pt-1">Rp 1.729.000</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer group">
+      <div class="aspect-square w-full overflow-hidden bg-[#e5e5e5] mb-3">
+        <img 
+          src="img/men/Nike ReactX rejuven 8.jpg" 
+          alt="Nike ReactX Rejuven8" 
+          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+        >
+      </div>
+      <div class="flex flex-col space-y-0.5">
+        <h3 class="text-base font-bold text-black tracking-tight">Nike ReactX Rejuven8</h3>
+        <p class="text-sm text-neutral-400 font-medium">Men's Shoes</p>
+        <p class="text-base font-bold text-black pt-1">Rp 1.199.000</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer group">
+      <div class="aspect-square w-full overflow-hidden bg-[#e5e5e5] mb-3">
+        <img 
+          src="img/men/Nike Air Max 95 Big Bubble.jpg" 
+          alt="Nike Air Max 95 Big Bubble" 
+          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+        >
+      </div>
+      <div class="flex flex-col space-y-0.5">
+        <h3 class="text-base font-bold text-black tracking-tight">Nike Air Max 95 Big Bubble</h3>
+        <p class="text-sm text-neutral-400 font-medium">Men's Shoes</p>
+        <p class="text-base font-bold text-black pt-1">Rp 1.729.000</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="w-full px-12 py-10 bg-white">
+  <div class="flex justify-between items-center mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-black">Shop By Sport</h2>
+    <div class="flex items-center space-x-4">
+      <a href="#" class="text-base font-semibold text-black hover:text-neutral-600 transition-colors">Shop</a>
+      <div class="flex space-x-2">
+        <button class="w-8 h-8 bg-[#f5f5f5] hover:bg-[#e5e5e5] text-black rounded-full flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path>
+          </svg>
+        </button>
+        <button class="w-8 h-8 bg-[#e5e5e5] hover:bg-neutral-300 text-black rounded-full flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="relative w-full aspect-[4/5] overflow-hidden bg-neutral-100 group cursor-pointer">
+      <img 
+        src="img/men/Basketball.jpg" 
+        alt="Shop Basketball" 
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 object-center"
+      >
+      
+      <div class="absolute bottom-6 left-6 z-10">
+        <span class="bg-white text-black font-semibold px-5 py-2 rounded-full text-sm shadow-sm hover:bg-neutral-100 transition-colors block">
+          Shop Basketball
+        </span>
+      </div>
+    </div>
+
+    <div class="relative w-full aspect-[4/5] overflow-hidden bg-neutral-100 group cursor-pointer">
+      <img 
+        src="img/men/Running.jpg" 
+        alt="Shop Running" 
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 object-center"
+      >
+      <div class="absolute bottom-6 left-6 z-10">
+        <span class="bg-white text-black font-semibold px-5 py-2 rounded-full text-sm shadow-sm hover:bg-neutral-100 transition-colors block">
+          Shop Running
+        </span>
+      </div>
+    </div>
+
+    <div class="relative w-full aspect-[4/5] overflow-hidden bg-neutral-100 group cursor-pointer">
+      <img 
+        src="img/men/Football.jpg" 
+        alt="Shop Football" 
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 object-center"
+      >
+      <div class="absolute bottom-6 left-6 z-10">
+        <span class="bg-white text-black font-semibold px-5 py-2 rounded-full text-sm shadow-sm hover:bg-neutral-100 transition-colors block">
+          Shop Football
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<main class="max-w-7xl mx-auto px-6 py-16">
+        
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
+        <h1 class="text-7xl md:text-8xl font-normal tracking-wide uppercase text-black font-['Anton_SC'] leading-none">
+            SPOTLIGHT
+        </h1>
+        <p class="text-lg md:text-xl text-neutral-800 font-normal leading-relaxed max-w-1xl mx-auto pt-3">
+            Classic silhouettes and cutting-edge innovation to build your game from the ground up.
+        </p>
+    </div>
+
+  <div class="flex flex-col space-y-12 mb-24 max-w-6xl mx-auto">
+    <div class="grid grid-cols-4 sm:grid-cols-8 gap-4 text-center">
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Air_Jordan_1-.png" alt="Air Jordan 1" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Air Jordan 1</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Air_Force_1-.png" alt="Air Force 1" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Air Force 1</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Retro_Running-.png" alt="Retro Running" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Retro Running</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Metcon_10-.png" alt="Metcon 10" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Metcon 10</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Air_Max-.png" alt="Air Max" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Air Max</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Dunk-.png" alt="Dunk" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Dunk</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Shox-.png" alt="Shox" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Shox</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Vomero-.png" alt="Vomero" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Vomero</span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-4 sm:grid-cols-8 gap-4 text-center">
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Zoom_Fly-.png" alt="Zoom Fly" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Zoom Fly</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Cortez-.png" alt="Cortez" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Cortez</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <!-- Placeholder Baju -->
+          <img src="img/men/24.7-.png" alt="24.7" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">24.7</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Tennis_Shoes-.png" alt="Tennis Shoes" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Tennis Shoes</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Astrograbber-.png" alt="Astrograbber" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Astrograbber</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Tennis_Apparel-.png" alt="Tennis Apparel" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Tennis Apparel</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Rejuven_8-.png" alt="Rejuven8" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Rejuven8</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer group">
+        <div class="w-full aspect-square flex items-center justify-center p-2 mb-2">
+          <img src="img/men/Pegasus_Premium-.png" alt="Pegasus Premium" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform">
+        </div>
+        <span class="text-xs font-bold text-black tracking-tight leading-tight">Pegasus Premium</span>
+      </div>
+    </div>
+  </div>
+   <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 pt-8 border-t border-neutral-100">
+    
+    <div class="flex flex-col space-y-3">
+      <h3 class="text-sm font-bold text-black tracking-tight mb-1">Men's Shoes</h3>
+      <ul class="space-y-3 text-sm font-medium text-neutral-400">
+        <li><a href="#" class="hover:text-black transition-colors">All Men's Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Lifestyle Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Running Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Football Boots</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Gym & Training Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Basketball Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Jordan Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Nike Air Max Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Nike Flyknit Shoes</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Nike Free Shoes</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col space-y-3">
+      <h3 class="text-sm font-bold text-black tracking-tight mb-1">Men's Clothing</h3>
+      <ul class="space-y-3 text-sm font-medium text-neutral-400">
+        <li><a href="#" class="hover:text-black transition-colors">All Men's Clothing</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's T-Shirts</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Long-Sleeve Tops</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Short-Sleeve Tops</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Hoodies</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Jackets</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Trousers</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Jogger Pants</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Dri-FIT Clothing</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col space-y-3">
+      <h3 class="text-sm font-bold text-black tracking-tight mb-1">Men's Gear</h3>
+      <ul class="space-y-3 text-sm font-medium text-neutral-400">
+        <li><a href="#" class="hover:text-black transition-colors">All Men's Accessories</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Bags</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Hats</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Shocks</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Drawstring Bags</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Duffel Bags</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col space-y-3">
+      <h3 class="text-sm font-bold text-black tracking-tight mb-1">Featured</h3>
+      <ul class="space-y-3 text-sm font-medium text-neutral-400">
+        <li><a href="#" class="hover:text-black transition-colors">All Men's Products</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">New Men's Releases</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Air Force 1</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Vapormax</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Air Max 720</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Air Max 270</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Air Max 97</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Air Max 95</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Cortez</a></li>
+        <li><a href="#" class="hover:text-black transition-colors">Men's Gifts</a></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+  <footer class="bg-white text-black pt-12 pb-8 px-4 md:px-12 border-t border-gray-200 text-[12px]">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4 mb-16">
+      <div class="space-y-3">
+        <h4 class="font-bold uppercase tracking-wider text-[12px]">Resources</h4>
+        <ul class="space-y-3 font-medium text-[#707072]">
+          <li><a href="#" class="hover:text-black transition">Find A Store</a></li>
+          <li><a href="#" class="hover:text-black transition">Become A Member</a></li>
+          <li><a href="#" class="hover:text-black transition">Running Shoe Finder</a></li>
+          <li><a href="#" class="hover:text-black transition">Nike Coaching</a></li>
+          <li><a href="#" class="hover:text-black transition">Education Discounts</a></li>
+          <li><a href="#" class="hover:text-black transition">Send Us Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-3">
+        <h4 class="font-bold uppercase tracking-wider text-[12px]">Help</h4>
+        <ul class="space-y-3 font-medium text-[#707072]">
+          <li><a href="#" class="hover:text-black transition">Get Help</a></li>
+          <li><a href="#" class="hover:text-black transition">Order Status</a></li>
+          <li><a href="#" class="hover:text-black transition">Delivery</a></li>
+          <li><a href="#" class="hover:text-black transition">Returns</a></li>
+          <li><a href="#" class="hover:text-black transition">Payment Options</a></li>
+          <li><a href="#" class="hover:text-black transition">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-3">
+        <h4 class="font-bold uppercase tracking-wider text-[12px]">Company</h4>
+        <ul class="space-y-3 font-medium text-[#707072]">
+          <li><a href="#" class="hover:text-black transition">About Nike</a></li>
+          <li><a href="#" class="hover:text-black transition">News</a></li>
+          <li><a href="#" class="hover:text-black transition">Careers</a></li>
+          <li><a href="#" class="hover:text-black transition">Investors</a></li>
+          <li><a href="#" class="hover:text-black transition">Sustainability</a></li>
+          <li><a href="#" class="hover:text-black transition">Impact</a></li>
+          <li><a href="#" class="hover:text-black transition">Report a Concern</a></li>
+        </ul>
+      </div>
+
+      <div class="flex md:justify-end items-start pt-1 md:pt-0">
+        <button class="flex items-center space-x-1.5 font-medium text-black hover:opacity-60 transition">
+          <svg class="w-[15px] h-[15px] text-[#111111]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" />
+          </svg>
+          <span>Indonesia</span>
+        </button>
+      </div>
+
+    </div>
+
+    <div class="border-t border-transparent pt-4">
+      <div class="flex flex-wrap items-center gap-x-9 gap-y-4 text-[#707072] font-medium">
+        <span class="text-black font-normal">© 2026 Nike, Inc. All rights reserved</span>
+        <div class="relative inline-block">
+          <button id="guidesBtn" class="flex items-center space-x-1 text-black hover:opacity-60 transition focus:outline-none">
+            <span>Guides</span>
+            <svg id="guidesArrow" class="w-3 h-3 transform transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+            </svg>
+          </button>
+
+          <div id="guidesMenu" class="hidden absolute bottom-full left-0 mb-2 w-52 bg-white border border-gray-200 shadow-xl rounded-md py-2 z-50">
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Air</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Air Force 1</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Air Max</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike FlyEase</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Flyknit</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Flyleather</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Free</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Joyride</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Pegasus</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike React</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Vaporfly</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Zoom Fly</a>
+            <a href="#" class="block px-4 py-2 text-black hover:bg-gray-100 transition">Nike Zoomx</a>
+          </div>
+        </div>
+
+        <a href="#" class="hover:text-black transition py-1">Terms of Sale</a>
+        <a href="#" class="hover:text-black transition py-1">Terms of Use</a>
+        <a href="#" class="hover:text-black transition py-1">Nike Privacy Policy</a>
+        <a href="#" class="hover:text-black transition py-1">Privacy Settings</a>
+      </div>
+    </div>
+
+
+  <script>
+    
+    const guidesBtn = document.getElementById('guidesBtn');
+    const guidesMenu = document.getElementById('guidesMenu');
+    const guidesArrow = document.getElementById('guidesArrow');
+
+    guidesBtn.addEventListener('click', (e) => {
+      e.stopPropagation(); 
+      const isHidden = guidesMenu.classList.contains('hidden');
+      if (isHidden) {
+        guidesMenu.classList.remove('hidden');
+        guidesArrow.classList.add('rotate-180');
+      } else {
+        guidesMenu.classList.add('hidden');
+        guidesArrow.classList.remove('rotate-180');
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!guidesMenu.contains(e.target) && e.target !== guidesBtn) {
+        guidesMenu.classList.add('hidden');
+        guidesArrow.classList.remove('rotate-180');
+      }
+    });
+  </script>
+  
+</body>
+</html>

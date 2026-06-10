@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Landing Page Concept</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton+SC&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-white font-sans text-black antialiased">
+
+  <header class="w-full bg-white border-b border-gray-100">
+    <div class="w-full bg-[#f5f5f5] border-b border-gray-200 px-4 md:px-12 py-2 flex items-center justify-between text-xs font-medium text-gray-500">
+      <a href="#" class="flex items-center space-x-1 hover:text-black no-underline">
+        <span>&lt;</span>
+        <span><a href="index.html">Visit Nike.com</a></span>
+      </a>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="hover:text-black no-underline">Join/Log In</a>
+        <span class="text-gray-300">|</span>
+        <a href="#" class="hover:text-black no-underline">Help</a>
+        <span class="text-gray-300">|</span>
+        <a href="#" class="hover:text-black text-sm"><i class="fa-solid fa-cart-shopping"></i></a>
+        <span class="text-gray-300">|</span>
+        <div class="flex items-center space-x-1 text-black font-normal cursor-pointer">
+            <i class="fa-solid fa-location-dot text-sm text-gray-500"></i>
+            <span>Indonesia</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full max-w-[1440px] mx-auto px-4 md:px-12 h-16 flex items-center justify-between">
+      <div class="flex flex-col items-center justify-center cursor-pointer select-none">
+        <div class="flex flex-col items-center justify-center cursor-pointer select-none">
+            <img src="img/nike red.png" alt="Logo Kustom" class="w-12 h-5 object-contain" />
+            <span class="text-[#E01A22] font-notmal text-lg tracking-normal leading-none -mt-1 font-['Anton_SC']">SNKRS</span>
+        </div>
+      </div>
+
+<nav class="flex items-center h-full space-x-8 md:space-x-10">
+  <a id="tab-feed" 
+    href="javascript:void(0)" 
+    onclick="switchTab('feed')" 
+    class="h-16 flex items-center justify-center text-base font-medium border-b-2 transition-all duration-200 text-black border-black no-underline">Feed</a>
+  <a id="tab-instock" 
+    href="javascript:void(0)" 
+    onclick="switchTab('instock')" 
+    class="h-16 flex items-center justify-center text-base font-medium border-b-2 transition-all duration-200 text-black border-transparent hover:text-black no-underline">In Stock</a>
+  <a id="tab-upcoming" 
+    href="javascript:void(0)" 
+    onclick="switchTab('upcoming')" 
+    class="h-16 flex items-center justify-center text-base font-medium border-b-2 transition-all duration-200 text-black border-transparent hover:text-black no-underline">Upcoming</a>
+  <a id="tab-maps" 
+    href="javascript:void(0)" 
+    onclick="switchTab('maps')" 
+    class="h-16 flex items-center justify-center text-base font-medium border-b-2 transition-all duration-200 text-black border-transparent hover:text-black no-underline">Maps</a>
+</nav>
+      <div class="hidden md:block w-[60px]"></div>
+    </div>
+  </header>
+
+<div id="content-feed" class="tab-content block">
+  <section class="w-full max-w-[1440px] mx-auto px-4 md:px-12 py-10 bg-white font-sans text-black">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 gap-y-24">
+    
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f1 south-korea-x-peaceminusone-collection.avif" alt="South Korea x PEACEMINUSONE" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">South Korea x PEACEMINUSONE</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Collection</h4>
+        </div>
+        <span class="px-6 py-4 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f2 england-x-palace-collection.avif" alt="England x Palace" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">England x Palace</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Collection</h4>
+        </div>
+        <span class="px-4 py-2 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f3 netherlands-x-patta-collection.avif" alt="Netherlands x Patta" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">Netherlands x Patta</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Collection</h4>
+        </div>
+        <span class="px-6 py-4 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f4 england-x-palace-fly-cap.avif" alt="England x Palace Fly Cap" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">England x Palace</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Fly Cap</h4>
+        </div>
+        <span class="px-4 py-2 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f5 france-x-jacquemus-collection.avif" alt="France x Jacquemus" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">France x Jacquemus</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Collection</h4>
+        </div>
+        <span class="px-4 py-2 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-gray-100 mb-4">
+        <img src="img/snkrs/f6 snkrs-presents-nike-air-lab-at-milano-design-week.avif" alt="Nike Air Lab" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">Nike Air Lab at Milano Design Week</span>
+          <h4 class="text-xl font-medium text-black leading-tight">SNKRS PRESENTS</h4>
+        </div>
+        <button class="px-5 py-2.5 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+          Learn More
+        </button>
+      </div>
+    </div>
+    
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+        <img src="img/snkrs/f7 air-jordan-1-retro-low-og-sail-and-university-red.avif" alt="Air Jordan 1 Retro Low OG" class="w-full h-auto object-contain" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Jordan 1 Retro Low OG</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Sail and University Red</h4>
+        </div>
+        <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+          Buy
+        </button>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-black mb-4">
+        <img src="img/snkrs/f8 street-snkrs-toma-harlem.avif" alt="Street SNKRS" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="flex items-start justify-end w-full px-1">
+        <button class="px-5 py-2.5 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+          Learn More
+        </button>
+      </div>
+    </div>
+
+    <div class="flex flex-col cursor-pointer">
+      <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+        <img src="img/snkrs/f9 nike-sb-air-force-1-low-flax-and-black.avif" alt="Nike SB Air Force 1 Low" class="w-full h-auto object-contain" />
+      </div>
+      <div class="flex items-start justify-between w-full px-1">
+        <div class="flex flex-col">
+          <span class="text-base font-normal text-black tracking-tight mb-0.5">Nike SB Air Force 1 Low</span>
+          <h4 class="text-xl font-medium text-black leading-tight">Flax and Black</h4>
+        </div>
+        <span class="px-6 py-4 bg-[#f5f5f5] text-gray-400 text-base font-medium rounded-full select-none">Coming Soon</span>
+      </div>
+    </div>
+  </div>
+
+    <div id="load-more-container" class="col-span-full flex flex-col items-center mt-10 mb-6">
+        <button onclick="showCards()" class="px-6 py-2.5 bg-white text-black text-base font-medium rounded-full border border-gray-300 hover:border-black transition-colors duration-200 select-none">
+          Load More
+        </button>
+        <div class="w-full border-b border-gray-200 mt-12"></div>
+      </div>
+
+    </div> 
+    <div id="extra-row-container" class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-12 mt-12 hidden"></div>
+</section>
+</div>
+
+<div id="content-instock" class="tab-content hidden">
+  <section class="w-full max-w-[1440px] mx-auto px-4 md:px-12 py-10 bg-white font-sans text-black">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 gap-y-24">
+      
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is1 air-jordan-1-low-og-regency-purple-and-dark-raisin.avif" alt="Air Jordan 1 Low OG" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Jordan 1 Low OG</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Regency Purple and Dark Raisin</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is2 air-jordan-12-taxi.avif" alt="Air Jordan 12" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Jordan 12</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Taxi</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/f7 air-jordan-1-retro-low-og-sail-and-university-red.avif" alt="Air Jordan 1 Retro Low OG" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Jordan 1 Retro Low OG</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Sail and University Red</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is4 air-trainer-sc-pro-purple.avif" alt="Air Trainer SC" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Trainer SC</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Pro Purple</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is5 air-max-goadome-low-black.avif" alt="Air Max Goadome Low" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Air Max Goadome Low</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Black</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is6 shox-r4-noble-green-and-team-kelly-green.avif" alt="Shox R4" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Shox R4</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Noble Green and Team Kelly Green</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is7 structure-plus-spruce-fog-ir2170-300-release-date.avif" alt="Structure Plus" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Structure Plus</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Spruce Fog</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is8 structure-plus-summit-white-ir2170-100-release-date.avif" alt="Structure Plus" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Structure Plus</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Summit White</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col cursor-pointer">
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#f5f5f5] mb-4 flex items-center justify-center p-4">
+          <img src="img/snkrs/is9 women-s-shox-z-calistra-black-ir5510-001-release-date.avif" alt="Women's Shox Z Calistra" class="w-full h-auto object-contain" />
+        </div>
+        <div class="flex items-start justify-between w-full px-1">
+          <div class="flex flex-col">
+            <span class="text-base font-normal text-black tracking-tight mb-0.5">Women's Shox Z Calistra</span>
+            <h4 class="text-xl font-medium text-black leading-tight">Black</h4>
+          </div>
+          <button class="px-6 py-2 bg-black text-white text-base font-semibold rounded-full hover:bg-gray-800 transition-colors duration-200">
+            Buy
+          </button>
+        </div>
+      </div>
+
+    <div id="load-more-container" class="col-span-full flex flex-col items-center mt-10 mb-6">
+        <button onclick="showCards()" class="px-6 py-2.5 bg-white text-black text-base font-medium rounded-full border border-gray-300 hover:border-black transition-colors duration-200 select-none">
+          Load More
+        </button>
+        <div class="w-full border-b border-gray-200 mt-12"></div>
+      </div>
+    </div> 
+    <div id="extra-row-container" class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-12 mt-12 hidden"></div>
+    </div>
+  </section>
+</div>
+
+
+<div id="content-upcoming" class="tab-content hidden">
+  <section class="max-w-[1440px] mx-auto px-4 md:px-12 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <div class="flex flex-col">
+        <div class="bg-[#f5f5f5] rounded-xl p-6 mb-4 relative aspect-[4/5] flex flex-col justify-between">
+          <div><p class="text-xl font-bold leading-none">9</p><p class="text-base font-medium">Jun</p></div>
+          <div class="w-full h-full flex items-center justify-center">
+            <img src="img/snkrs/upco1 nike-sb-air-force-1-low-flax-and-black.avif" alt="Nike SB Air Force 1 Low" class="w-full h-auto object-contain" />
+          </div>
+        </div>
+        <div class="flex justify-between items-end px-1">
+          <div><p class="text-base text-gray-500">Nike SB Air Force 1 Low</p><h4 class="text-2xl font-medium">Flax and Black</h4></div>
+          <span class="bg-gray-100 px-4 py-2 rounded-full text-base font-bold text-gray-400">Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <div class="bg-[#f5f5f5] rounded-xl p-6 mb-4 relative aspect-[4/5] flex flex-col justify-between">
+          <div><p class="text-xl font-bold leading-none">11</p><p class="text-base font-medium">Jun</p></div>
+          <div class="w-full h-full flex items-center justify-center">
+            <img src="img/snkrs/upco2 air-max-ishod-premium-volt-and-black.avif" alt="Air Max Ishod Premium" class="w-full h-auto object-contain" />
+          </div>
+        </div>
+        <div class="flex justify-between items-end px-1">
+          <div><p class="text-base text-gray-500">Air Max Ishod Premium</p><h4 class="text-2xl font-medium">Volt and Black</h4></div>
+          <span class="bg-gray-100 px-4 py-2 rounded-full text-base font-bold text-gray-400">Coming Soon</span>
+        </div>
+    </div>
+    </div>
+  </section>
+</div>
+
+
+
+<script>
+  function switchTab(tabName) {
+    const allContents = document.querySelectorAll('.tab-content');
+    allContents.forEach(content => {
+      content.classList.remove('block');
+      content.classList.add('hidden');
+    });
+
+    const activeContent = document.getElementById(`content-${tabName}`);
+    if (activeContent) {
+      activeContent.classList.remove('hidden');
+      activeContent.classList.add('block');
+    }
+
+    const tabs = ['feed', 'instock', 'upcoming', 'maps'];
+    tabs.forEach(tab => {
+      const tabLink = document.getElementById(`tab-${tab}`);
+      if (tabLink) {
+        tabLink.classList.remove('text-black', 'border-black');
+        tabLink.classList.add('text-gray-400', 'border-transparent');
+      }
+    });
+
+    const currentActiveTab = document.getElementById(`tab-${tabName}`);
+    if (currentActiveTab) {
+      currentActiveTab.classList.remove('text-gray-400', 'border-transparent');
+      currentActiveTab.classList.add('text-black', 'border-black');
+    }
+  } 
+
+  function showCards() {
+    document.getElementById('extra-row-container').classList.remove('hidden');
+    document.getElementById('load-more-container').remove();
+  }
+
+    
+</script>
+
+  
+
+</body>
+</html>
